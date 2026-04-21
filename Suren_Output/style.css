@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Open Sans", sans-serif;
+  background: linear-gradient(180deg, #f4f1e8 0%, #e7dfc9 100%);
+  color: #1f1f1f;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 100%;
+  max-width: 430px;
+  padding: 20px 16px 40px;
+}
+
+.app-card {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(8px);
+  border-radius: 24px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  margin-top: 20px;
+}
+
+h1 {
+  font-size: 2rem;
+  margin: 0 0 8px;
+}
+
+.subtitle {
+  margin: 0 0 20px;
+  color: #5c5c5c;
+  font-size: 0.95rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+#prayerInput {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #d8d2c4;
+  border-radius: 16px;
+  font-size: 1rem;
+  outline: none;
+  background: #fffdf8;
+  margin-bottom: 14px;
+}
+
+#prayerInput:focus {
+  border-color: #9b8b5a;
+  box-shadow: 0 0 0 4px rgba(155, 139, 90, 0.12);
+}
+
+#btn {
+  width: 100%;
+  border: none;
+  border-radius: 16px;
+  padding: 14px 16px;
+  font-size: 1rem;
+  font-weight: 700;
+  background: #8d7b4c;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+#btn:active {
+  transform: scale(0.98);
+}
+
+#output {
+  margin-top: 20px;
+}
+
+.output-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.surah-card {
+  background: white;
+  border-radius: 18px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  border: 1px solid #eee7d8;
+}
+
+.surah-number {
+  font-size: 0.85rem;
+  color: #8a7d5c;
+  margin-bottom: 4px;
+}
+
+.surah-name {
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding-top: 40px;
+  }
+}

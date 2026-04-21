@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Suren Output</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <main class="container">
+    <section class="app-card">
+      <h1>Suren Output</h1>
+      <p class="subtitle">Gib ein Gebet ein und erhalte 2 zufällige Suren aus Juz 30.</p>
+
+      <label for="prayerInput">Gebet</label>
+      <input
+        type="text"
+        id="prayerInput"
+        placeholder="z. B. Dhuhr"
+      />
+
+      <button onclick="generateSurahs()" id="btn">Suren anzeigen</button>
+
+      <div id="output"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
